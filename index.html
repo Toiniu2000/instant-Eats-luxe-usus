@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instant Eats - Burger Wagyu & Fromage Fondant</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold','Helvetica Neue',sans-serif;
+    background: #FFEEE9;
+    color: #2D1C1C;
+    padding: 10vh 8vw;
+    line-height: 1.8;
+  }
+  .title {
+    font-size: 3.2em;
+    color: #34C88A;
+    font-weight: bold;
+    text-shadow: 0 0 12px #b4f5dd;
+    margin-bottom: 5vh;
+  }
+  .platforms {
+    font-size: 1.2em;
+    color: #34C88A;
+    margin-bottom: 10vh;
+  }
+  .platforms a {
+    color: #34C88A;
+    text-decoration: none;
+    margin: 0 0.5em;
+  }
+  .card {
+    background: #FFF3F1;
+    border-radius: 40px;
+    padding: 8vh 6vw;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  }
+  .section, .step {
+    margin-bottom: 6vh;
+    font-size: 1.25em;
+  }
+  .highlight {
+    background: #FFE0D6;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    margin-bottom: 6vh;
+    font-size: 1.1em;
+  }
+  b { color: #4B2F2F; }
+  ul.ingredients {
+    margin: 2vh 0 6vh 2vw;
+    font-size: 1.2em;
+    color: #3B2C2C;
+  }
+  ul.ingredients li { margin-bottom: 0.8em; }
+  @media (max-width:768px) {
+    .title { font-size: 2.4em; margin-bottom: 5vh; }
+    .card { padding: 6vh 4vw; }
+    .section, .step, .highlight { font-size: 1.2em; margin-bottom: 5vh; }
+    ul.ingredients { font-size: 1.1em; }
+  }
+</style>
+</head>
+<body>
+  <div class="title">🍔 Burger Wagyu & Fromage Fondant</div>
+  <div class="platforms">
+    Disponible sur 
+    <a href="#">TikTok</a> • 
+    <a href="#">Instagram</a> • 
+    <a href="#">Facebook</a>
+  </div>
+  <div class="card">
+    <div class="section"><b>Temps :</b> 25 min | <b>Style :</b> Luxe | <b>Difficulté :</b> Facile | <b>Budget :</b> 💸💸</div>
+    <div class="section"><b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>2 pains burger briochés</li>
+        <li>200g de steak haché de boeuf</li>
+        <li>1 tranche de fromage à fondre (emmental ou cheddar)</li>
+        <li>Feuilles de salade</li>
+        <li>1 tomate</li>
+        <li>1 c. à soupe de mayonnaise</li>
+        <li>1 c. à café de moutarde</li>
+        <li>Sel, poivre</li>
+        <li>Huile pour cuisson</li>
+      </ul>
+    </div>
+    <div class="step"><b>1.</b> Forme le steak haché en galette régulière.
+      <div class="highlight">💡 Astuce : Appuie légèrement au centre pour éviter que le steak gonfle à la cuisson.</div>
+    </div>
+    <div class="step"><b>2.</b> Chauffe une poêle avec un peu d'huile et fais cuire le steak 3-4 min de chaque côté selon la cuisson désirée.
+      <div class="highlight">🔥 Conseil : Assaisonne sel et poivre à la fin pour garder le jus à l'intérieur.</div>
+    </div>
+    <div class="step"><b>3.</b> Toaste légèrement les pains, étale la mayonnaise et moutarde.
+      <div class="highlight">💪 Motivation : Un pain légèrement doré ajoute du croquant et de la chaleur au burger.</div>
+    </div>
+    <div class="step"><b>4.</b> Ajoute salade, tomate, steak puis fromage fondant. Referme le burger et presse légèrement.
+      <div class="highlight">🎯 Présentation : Coupe en deux pour montrer le fromage fondant et les couleurs du burger.</div>
+    </div>
+    <p style="font-size:0.8em;color:#888;">Participe au challenge #InstantEatsChallenge – Merci pour le soutien 🙏</p>
+  </div>
+</body>
+</html>
+
+
+<div class="card">
+  <div class="title">📝 Quiz Express</div>
+  <div class="section"><b>Question :</b> Quel ingrédient rend un burger “fondant” ?</div>
+  <div class="highlight">
+    <button onclick="checkAnswer('fromage')">A) Tomate</button><br><br>
+    <button onclick="checkAnswer('fromage')">B) Fromage</button><br><br>
+    <button onclick="checkAnswer('fromage')">C) Salade</button><br><br>
+    <button onclick="checkAnswer('fromage')">D) Pain</button>
+  </div>
+  <div id="result" class="section" style="font-weight:bold;"></div>
+</div>
+
+<script>
+function checkAnswer(answer){
+    const result = document.getElementById('result');
+    if(answer === 'fromage'){
+        result.innerHTML = '✅ Correct ! Le fromage fondant rend le burger délicieux.';
+        result.style.color = '#34C88A';
+    } else {
+        result.innerHTML = '❌ Faux ! Essaie encore.';
+        result.style.color = '#D63939';
+    }
+}
+</script>
